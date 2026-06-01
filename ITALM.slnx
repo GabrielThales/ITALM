@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="readme.md" />
+  </Folder>
+  <Folder Name="/Itens de Solução/docs/" />
+  <Project Path="ITALM.GestaoHardware.Domain/ITALM.GestaoHardware.Domain.csproj" />
+  <Project Path="ITALM.GestaoHardware.Testes/ITALM.Testes.csproj" />
+  <Project Path="ITALM.GestaoSoftware.Domain/ITALM.GestaoSoftware.Domain.csproj" Id="e6b68f4c-c5d6-4093-81bf-3964927dcce8" />
+  <Project Path="ITALM.Infrastructure/ITALM.Infrastructure.csproj" Id="0b511675-5a7f-4b2f-8696-11aac65c6b5b" />
+</Solution>

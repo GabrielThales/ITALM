@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ITALM.GestaoHardware.Domain.Entities.Hardware">
+    <Position X="23.75" Y="0.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAACgAEEAAAAAAAAAhAAAAAAAAAAgAAAAAgAAAAAEEA=</HashCode>
+      <FileName>Entities\Hardware.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Modelo" />
+      <Property Name="Aquisicao" />
+      <Property Name="Status" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Entities.Notebook">
+    <Position X="20.25" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Entities\Notebook.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Especificacoes" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Entities.Smartphone">
+    <Position X="23.75" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA=</HashCode>
+      <FileName>Entities\Smartphone.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Entities.Tablet">
+    <Position X="25.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA=</HashCode>
+      <FileName>Entities\Tablet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Entities.Monitor">
+    <Position X="27.25" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAA=</HashCode>
+      <FileName>Entities\Monitor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Entities.Desktop">
+    <Position X="22" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Entities\Desktop.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Especificacoes" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.ValueObjects.DetalhesAquisicao">
+    <Position X="27.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABEAAAAAAAAAAAAAAAAAABAAAAAAAABAAAA=</HashCode>
+      <FileName>ValueObjects\DetalhesAquisicao.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.ValueObjects.EspecificacoesComputador">
+    <Position X="17.75" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAQEAAAAAAAAA=</HashCode>
+      <FileName>ValueObjects\EspecificacoesComputador.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.ValueObjects.ModeloHardware">
+    <Position X="20.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAIAAAAAAAAAAAAQAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ValueObjects\ModeloHardware.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Factories.ComputadorFactory">
+    <Position X="20.25" Y="8.75" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAA=</HashCode>
+      <FileName>Factories\ComputadorFactory.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Factories.DispositivoMovelFactory">
+    <Position X="23.75" Y="8.75" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAABAAAAAAAAAAAAAAAAABAAAAAAAQAIAAA=</HashCode>
+      <FileName>Factories\DispositivoMovelFactory.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Factories.MonitorFactory">
+    <Position X="27.25" Y="8.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Factories\MonitorFactory.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Policies.PoliticaObsolescenciaNotebook">
+    <Position X="20.25" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Policies\PoliticaObsolescenciaNotebook.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Policies.PoliticaObsolescenciaDesktop">
+    <Position X="22" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Policies\PoliticaObsolescenciaDesktop.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Policies.PoliticaObsolescenciaMonitor">
+    <Position X="27.25" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Policies\PoliticaObsolescenciaMonitor.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Policies.PoliticaObsolescenciaSmartphone">
+    <Position X="23.75" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Policies\PoliticaObsolescenciaSmartphone.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="ITALM.GestaoHardware.Domain.Policies.PoliticaObsolescenciaTablet">
+    <Position X="25.5" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Policies\PoliticaObsolescenciaTablet.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Interface Name="ITALM.GestaoHardware.Domain.Policies.IPoliticaObsolescencia">
+    <Position X="17.75" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Policies\IPoliticaObsolescencia.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="ITALM.GestaoHardware.Domain.Enums.StatusHardware" Collapsed="true">
+    <Position X="29.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgEAACAAAAAAAABAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Enums\StatusHardware.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
