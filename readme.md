@@ -14,7 +14,7 @@ O **ITALM-Flow** (IT Asset Lifecycle Management) surge para resolver essa comple
 ## 3. Mapa de Contextos (Context Map)
 A arquitetura do ITALM-Flow foi desenhada com total autonomia entre seus domínios, optando estrategicamente por **não utilizar um Shared Kernel** entre as equipes internas para garantir evolução independente (Zero Acoplamento).
 
-![Modelagem Estratégica e Context Map do ITALM-Flow](./docs/diagrama-contextos.jpg)
+![Modelagem Estratégica e Context Map do ITALM-Flow](![Modelagem Estratégica e Context Map do ITALM-Flow](https://raw.githubusercontent.com/GabrielThales/ITALM/main/docs/diagrama-contexto.jpg))
 > **Figura 1: Modelagem Estratégica e Mapa de Contextos do ITALM-Flow**
 > *O diagrama ilustra a arquitetura orientada a domínio adotada no sistema. À direita, o Context Map demonstra a separação do Core Domain em dois Bounded Contexts autônomos (Hardware e Software), ambos integrados a um subdomínio genérico externo (Sistema RH) por meio de camadas anticorrupção (ACL). À esquerda, o detalhamento tático evidencia o isolamento estrutural: a ausência de um "Shared Kernel" permite que cada contexto possua sua própria entidade local focada (`UsuarioParaHardware` e `UsuarioParaLicenca`). Destaca-se também o uso de herança e polimorfismo na abstração do Hardware, garantindo que especialistas possuam comportamentos próprios enquanto respeitam o limite transacional da raiz de agregação.*
 
